@@ -1,0 +1,138 @@
+SELF_DESTRUCT.LINE_1	もうやめた
+SELF_DESTRUCT.LINE_2	さらば！
+SELF_DESTRUCT.LINE_3	アデュー
+SELF_DESTRUCT.LINE_4	さようなら
+SELF_DESTRUCT.LINE_5	アウフ・ヴィーダーゼーエン
+SELF_DESTRUCT.LINE_6	アディオス
+SELF_DESTRUCT.LINE_7	チャオ
+SELF_DESTRUCT.LINE_8	オ・ルヴォワール
+SELF_DESTRUCT.LINE_9	アスタ・ラ・ビスタ
+SELF_DESTRUCT.LINE_10	シーユーレイター
+SELF_DESTRUCT.LINE_11	またあとで
+SELF_DESTRUCT.LINE_12	じゃあね
+SELF_DESTRUCT.LINE_13	ほなさいなら
+SELF_DESTRUCT.LINE_14	さよなら三角
+SELF_DESTRUCT.LINE_15	じゃあの
+SELF_DESTRUCT.LINE_16	バイバイ
+SELF_DESTRUCT.LINE_17	バーイ
+SELF_DESTRUCT.LINE_18	ああああああああ!
+SELF_DESTRUCT.LINE_19	あああああああああああああああ!
+SELF_DESTRUCT.LINE_20	じゃあ... ... んん?
+SELF_DESTRUCT.LINE_21	痛いよ
+SELF_DESTRUCT.LINE_22	もうだめだ
+SELF_DESTRUCT.LINE_23	どうして?
+SELF_DESTRUCT.LINE_24	ごめんね
+SELF_DESTRUCT.LINE_25	光が見えた
+SELF_DESTRUCT.LINE_26	さびしいな
+SELF_DESTRUCT.LINE_27	ヘイ・ドー!
+SELF_DESTRUCT_CANCEL	自爆シーケンスから復帰しました!
+LEFT_BEHIND.LINE_1	君はボクを見捨てた
+LEFT_BEHIND.LINE_2	あいつらに見捨てられた
+LEFT_BEHIND.LINE_3	チームから切り捨てられた
+LEFT_BEHIND.LINE_4	みんなに忘れられた
+LEFT_BEHIND.LINE_5	友達が破滅させようとしている
+LEFT_BEHIND.LINE_6	あいつらはボクのこと置き去りにした
+LEFT_BEHIND.LINE_7	みんなはボクのこと置き去りにした
+LEFT_BEHIND.LINE_8	みんなみんな、ボクを見捨てた
+LEFT_BEHIND.LINE_9	信じてたのに、もう誰もいない
+LEFT_BEHIND.LINE_10	仲間はボクを見捨てた
+LEFT_BEHIND.LINE_11	途方に暮れた
+LEFT_BEHIND.LINE_12	どうして待ってくれなかったの?
+LEFT_BEHIND.LINE_13	何か悪いことした?
+LEFT_BEHIND.LINE_14	もう信じられないよ
+LEFT_BEHIND.LINE_15	どうしてそんなことを?
+LEFT_BEHIND.LINE_16	そんなこと、ありえない
+LEFT_BEHIND.LINE_17	今はもう、ひとりぼっち
+LEFT_BEHIND.LINE_18	みんなが唯一の希望だったのに
+LEFT_BEHIND.LINE_19	もっと早く気づくべきだった
+LEFT_BEHIND.LINE_20	不公平だ
+LEFT_BEHIND.LINE_21	みんな私を置き去りにした
+LEFT_BEHIND.LINE_22	みんなボクを見捨てた
+LEFT_BEHIND.LINE_23	みんなボクを闇に取り残した
+LEFT_BEHIND.LINE_24	言葉を交わす前に捨てられた
+LEFT_BEHIND.LINE_25	何も言われずに見捨てられた
+LEFT_BEHIND.LINE_26	みんなから静かに見切られた
+LEFT_BEHIND.LINE_27	だれも振り返ってくれなかった
+LEFT_BEHIND.LINE_28	みんなに無慈悲に忘れられた
+LEFT_BEHIND.LINE_29	たった今、みんなに裏切られた
+LEFT_BEHIND.LINE_30	たった今、みんなに見捨てられた
+TRUCK_WARNING	早くトラックに戻らないと...
+BETRAYAL_FAREWELL.LINE_1	裏切り
+BETRAYAL_FAREWELL.LINE_2	裏切りを検知
+BETRAYAL_FAREWELL.LINE_3	ごめんね
+BETRAYAL_FAREWELL.LINE_4	失敗した
+BETRAYAL_FAREWELL.LINE_5	ああ、またか
+BETRAYAL_FAREWELL.LINE_6	チームワークが夢をつかむ
+BETRAYAL_FAREWELL.LINE_7	友達だと思っていた
+BETRAYAL_FAREWELL.LINE_8	みんなチームだと思っていた
+BETRAYAL_FAREWELL.LINE_9	みんな仲間だと思っていた
+BETRAYAL_FAREWELL.LINE_10	みんな家族だと思っていた
+LOVE_POTION.TARGET_PLAYER.LINE_1	{playerName} が胸をドキドキさせるんだ
+LOVE_POTION.TARGET_PLAYER.LINE_2	{playerName}を見るたび、破産しちゃいそう!
+LOVE_POTION.TARGET_PLAYER.LINE_3	{playerName}, 一緒にカートに乗らない?
+LOVE_POTION.TARGET_PLAYER.LINE_4	知ってると思うけど, {playerName} って超絶スーパーかわいいよね
+LOVE_POTION.TARGET_PLAYER.LINE_5	好きな魔法使いは {playerName}!
+LOVE_POTION.TARGET_PLAYER.LINE_6	たくさん {playerName} と一緒にいたいな!
+LOVE_POTION.TARGET_PLAYER.LINE_7	{playerName} が毎日お世話してくれたらいいのに...
+LOVE_POTION.TARGET_PLAYER.LINE_8	{playerName}, キミに夢中で頭がおかしくなりそう!
+LOVE_POTION.TARGET_PLAYER.LINE_9	また {playerName} と一緒に納品できるのがまちきれないよ!
+LOVE_POTION.TARGET_PLAYER.LINE_10	{playerName} と一緒に銀座に行きたいな
+LOVE_POTION.TARGET_PLAYER.LINE_11	ボクは {playerName} のことが好きだと思ってる.
+LOVE_POTION.TARGET_PLAYER.LINE_12	{playerName} って経済的に考えてすばらしい笑顔してるよね
+LOVE_POTION.TARGET_PLAYER.LINE_13	{playerName} は最高の夢みたいだ
+LOVE_POTION.TARGET_PLAYER.LINE_14	{playerName} を見ると,心がウキウキしちゃう!
+LOVE_POTION.TARGET_PLAYER.LINE_15	{playerName} はお気に入りの愛すべきお調子者さ.
+LOVE_POTION.TARGET_PLAYER.LINE_16	また {playerName} にくすぐられるのが待ちきれない
+LOVE_POTION.TARGET_PLAYER.LINE_17	{playerName} のおかげで良い1日になるよ!
+LOVE_POTION.TARGET_PLAYER.LINE_18	{playerName} といると心がウキウキしちゃう!
+LOVE_POTION.TARGET_PLAYER.LINE_19	{playerName} となら秘密を打ち明けても良いかも
+LOVE_POTION.TARGET_PLAYER.LINE_20	{playerName} のおかげで笑みが止まらないよ!
+LOVE_POTION.TARGET_POTION.LINE_1	このポーション,たまらなく愛らしい!
+LOVE_POTION.TARGET_POTION.LINE_2	このポーション,本当に大好き!
+LOVE_POTION.TARGET_POTION.LINE_3	このポーションのことを考えると,なんだかワクワクしてピコピコしちゃう!
+LOVE_POTION.TARGET_POTION.LINE_4	このポーションは,最高に愛してやまない存在さ
+LOVE_POTION.TARGET_POTION.LINE_5	このポーションを見るたび,愛を告白したくなっちゃう
+LOVE_POTION.TARGET_POTION.LINE_6	このポーションのおかげで,最高の1日になるよ!
+LOVE_POTION.TARGET_POTION.LINE_7	どうやらボク,このポーションにすっかり夢中みたい
+LOVE_POTION.TARGET_POTION.LINE_8	このポーションがあれば,生涯はとっても素晴らしい
+LOVE_POTION.TARGET_POTION.LINE_9	このポーションを見ると,心にスイッチが入って起動しちゃう
+LOVE_POTION.TARGET_POTION.LINE_10	このポーションのことだけを考えるだけで,幸せな気分
+OUCH.LINE_1	イタイ! イタイ! イタイ!
+OUCH.LINE_2	イテ! イテ! イテ!
+OUCH.LINE_3	イタッ! イタタ! アイタタタ!
+OUCH.LINE_4	イダッ! アダッ! イデッ!
+OUCH.LINE_5	アウチ! アウチ! アウチ!
+OUCH.LINE_6	エラー エラー エラー
+OUCH.LINE_7	システムエラー
+OUCH.LINE_8	重大なエラー
+OUCH.LINE_9	エラー 404
+OUCH.LINE_10	ランタイムエラー
+OUCH.LINE_11	落ちていく
+OUCH.LINE_12	倒れていく
+OUCH.LINE_13	わあああああああ!
+OUCH.LINE_14	うわあああああああああああ!
+OUCH.LINE_15	ああああああ! ああ!
+OUCH.LINE_16	ああああああああああああああ!
+OUCH.LINE_17	ああああああああああああああああああああああああああ!
+OUCH.LINE_18	OH! OH! OH!
+OUCH.LINE_19	AH! AH! AH!
+MUSEUM.ROBOT.COUNTDOWN_3	three
+MUSEUM.ROBOT.COUNTDOWN_2	two
+MUSEUM.ROBOT.COUNTDOWN_1	one
+MUSEUM.ROBOT.GREEN_LIGHT_1	moving allowed
+MUSEUM.ROBOT.GREEN_LIGHT_2	dance
+MUSEUM.ROBOT.GREEN_LIGHT_3	run
+MUSEUM.ROBOT.GREEN_LIGHT_4	move your body
+MUSEUM.ROBOT.GREEN_LIGHT_5	keep moving
+MUSEUM.ROBOT.GREEN_LIGHT_6	faster
+MUSEUM.ROBOT.GREEN_LIGHT_7	twirl
+MUSEUM.ROBOT.GREEN_LIGHT_8	go go go
+MUSEUM.ROBOT.GREEN_LIGHT_9	entertain me
+MUSEUM.ROBOT.GREEN_LIGHT_10	wiggle
+MUSEUM.ROBOT.RED_LIGHT_1	stop
+MUSEUM.ROBOT.RED_LIGHT_2	no moving
+MUSEUM.ROBOT.RED_LIGHT_3	freeze
+MUSEUM.ROBOT.RED_LIGHT_4	stand still
+MUSEUM.ROBOT.RED_LIGHT_5	do not move
+MUSEUM.ROBOT.RED_LIGHT_6	not one step
+MUSEUM.ROBOT.RED_LIGHT_7	stay

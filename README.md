@@ -5,11 +5,17 @@ MOD不要で導入できます。
 
 ## TL;DR
 (いそいでいる人向け)
+
+インストーラーを使う または
 ```
 (R.E.P.O.のインストール先)\REPO_Data\StreamingAssets\Localizations\
 ```
 の中に `ja.zip` の中身を解凍してぶち込んでください
 
+## 重要
+- v0.5.0 のアップデートから公式で日本語がサポートされるようになりました
+- ただ公式版でも、機械翻訳気質だったり、未翻訳の部分があったりするため、もう少し更新を続けようかと思います
+- いわゆる自己満足ってやつです
 
 # インストールガイド
 1. [Releases](https://github.com/2UCL/translateREPO/releases/latest) から最新の `ja.zip` をダウンロード
@@ -34,5 +40,9 @@ MOD不要で導入できます。
 
 5. 開いたフォルダの中に、2.で展開した `ja` フォルダの中身 (readmeはなくてもOK) を移動する
 ![](/img/path4.png)
+
+1. ゲーム内言語を設定する
+   - 設定(SETTINGS) → 言語(LANGUAGE) → カスタム翻訳(CUSTOM TRANSLATIONS)
+   - 読み上げ言語(TEXT TO SPEACH LANGUAGE) はお好みでどうぞ
 
 1. 完了

@@ -26,9 +26,9 @@ TUTORIAL.TUMBLING.DUMMY_TEXT	バーがいっぱいになるまで [sprint] で�
 TUTORIAL.GRABBING.TEXT	[grab] で物をつかむ
 TUTORIAL.GRABBING.FOCUS_TEXT	物をつかんでみよう!
 TUTORIAL.GRABBING.DUMMY_TEXT	バーがいっぱいになるまで [grab] を押しながら物をつかんでください
-TUTORIAL.PUSHING_AND_PULLING.TEXT	[push] でつかんだ物の距離を調整
+TUTORIAL.PUSHING_AND_PULLING.TEXT	[pushAndPull] でつかんだ物の距離を調整
 TUTORIAL.PUSHING_AND_PULLING.FOCUS_TEXT	つかんだ物の距離を調整しよう!
-TUTORIAL.PUSHING_AND_PULLING.DUMMY_TEXT	バーがいっぱいになるまで [grab] で物をつかんで [push] で距離を調整してください
+TUTORIAL.PUSHING_AND_PULLING.DUMMY_TEXT	バーがいっぱいになるまで [grab] で物をつかんで [pushAndPull] で距離を調整してください
 TUTORIAL.ROTATING.TEXT	[grab2] でつかんだ物を回転
 TUTORIAL.ROTATING.FOCUS_TEXT	つかんだ物を回転しよう!
 TUTORIAL.ROTATING.DUMMY_TEXT	バーがいっぱいになるまで [grab] で物をつかんで [grab2] を使って回転させてください
@@ -70,9 +70,9 @@ TUTORIAL.OVERCHARGE_2.TEXT	複数人でつかめばオーバーチャージは�
 TUTORIAL.HEAD_SPECTATE_1.TEXT	死亡したらエネルギーを貯めて  一時的に話したり飛び跳ねたりすることができます
 TUTORIAL.HEAD_SPECTATE_2.TEXT	[jump] 長押しでジャンプ  高くジャンプするほど多くのバッテリーを消費します
 TUTORIAL.ENEMY_ELSA.TEXT	犬を撫でてあげよう!
-MOON_UI.SKIP	[menu] でスキップ
+MOON_UI.SKIP	[back] でスキップ
 TUTORIAL.EXTRACTION_REMINDER.TEXT	<b><u>抽出ポイント</u></b> を起動してお宝を納品する
-TUTORIAL.COSMETIC_WORLD_OBJECT_1.TEXT	これは <b><u>COSMETIC BOX</u></b>  納品すると報酬を得られます
+TUTORIAL.COSMETIC_WORLD_OBJECT_1.TEXT	これは <b><u>コスチュームボックス</u></b>  納品すると報酬を得られます
 TUTORIAL.COSMETIC_WORLD_OBJECT_2.TEXT	破損してしまったら 自分の体力を使って<b><u>修復</u></b>できます
 TUTORIAL.COSMETIC_SHOP_MACHINE.TEXT	ショップにあるマシンに <b><u>トークン</u></b> を入れて報酬を受け取ろう
 FOCUS.PREFIX	注目
@@ -175,7 +175,7 @@ ENEMY.RUNNER	リーパー
 ENEMY.SHADOW	ルーム
 ENEMY.SLOW_MOUTH	スピュワー
 ENEMY.SLOW_WALKER	トラッジ
-ENEMY.SPINNY	ギャムビット
+ENEMY.SPINNY	ギャンビット
 ENEMY.THIN_MAN	シャドーチャイルド
 ENEMY.TICK	チック
 ENEMY.TRICYCLE	ベラ
@@ -190,3 +190,14 @@ ARENA.MESSAGE.GAME_OVER	Game Over
 SPECTATE_LIST.HEADER	壊れた奴ら:
 ITEM.CART.MODE_STRONG	モード: 強
 ITEM.CART.MODE_WEAK	モード: 弱
+CHAT.PREFIX	チャット:
+SPECTATE_HEAD.PROMPT	[interact] で起動
+ENEMY.SNATCHER	ポニー
+MAP.SIGNAL_OFFLINE	信号なし
+MAP.SHOP.EMPTY	カラっぽ
+MAP.SHOP.TITLE	買い物リスト
+TUTORIAL.GAMEPAD_PUSHING_AND_PULLING.TEXT	つかんだ物は [pushPull] で距離を、[aim] で向きを調整
+TUTORIAL.GAMEPAD_PUSHING_AND_PULLING.DUMMY_TEXT	バーがいっぱいになるまで物を [grab] でつかみ、 [pushPull] と [aim] を使ってつかんだ物を動かしてください
+ITEM.GUN_REVOLVER	リボルバー銃
+ITEM.ORB_BATTERY	リチャージオーブ
+ITEM.MELEE_WHIP	ムチ

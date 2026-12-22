@@ -7,13 +7,13 @@ FOCUS.EXTRACTION.BACK_TO_TRUCK	Get back to the truck!
 TUTORIAL.TRANSITION_TEXT	Good job!
 TUTORIAL.MOVEMENT.TEXT	Use [move] to move.
 TUTORIAL.MOVEMENT.FOCUS_TEXT	Move to fill the progress bar!
-TUTORIAL.MOVEMENT.DUMMY_TEXT	Use [move] on your keyboard until the progress bar is filled!
+TUTORIAL.MOVEMENT.DUMMY_TEXT	Use [move] on your device until the progress bar is filled!
 TUTORIAL.JUMPING.TEXT	Press [jump] to jump.
 TUTORIAL.JUMPING.FOCUS_TEXT	Jump to fill the progress bar!
 TUTORIAL.JUMPING.DUMMY_TEXT	Press [jump] to do jumps until the progress bar is filled!
 TUTORIAL.SNEAKING.TEXT	Press [crouch] to sneak. Monsters are less likely to see you.
 TUTORIAL.SNEAKING.FOCUS_TEXT	Sneak to fill the progress bar!
-TUTORIAL.SNEAKING.DUMMY_TEXT	Hold [crouch] and use [move] until the progess is filled!
+TUTORIAL.SNEAKING.DUMMY_TEXT	Hold [crouch] and use [move] until the progress bar is filled!
 TUTORIAL.HIDING.TEXT	Use [crouch] to sneak under stuff and hide.
 TUTORIAL.HIDING.FOCUS_TEXT	Hide to fill the progress bar!
 TUTORIAL.HIDING.DUMMY_TEXT	Hold [crouch] and walk in under a prop, stay there until you fill the progress bar!
@@ -26,9 +26,9 @@ TUTORIAL.TUMBLING.DUMMY_TEXT	Run with [sprint], jump with [jump] and press [tumb
 TUTORIAL.GRABBING.TEXT	Grab objects using [grab].
 TUTORIAL.GRABBING.FOCUS_TEXT	Carry that thing to fill the progress bar!
 TUTORIAL.GRABBING.DUMMY_TEXT	Press and hold [grab] on an object until you fill the progress bar!
-TUTORIAL.PUSHING_AND_PULLING.TEXT	Use [push] to alter the distance of grabbed objects.
+TUTORIAL.PUSHING_AND_PULLING.TEXT	Use [pushAndPull] to alter the distance of grabbed objects.
 TUTORIAL.PUSHING_AND_PULLING.FOCUS_TEXT	Alter the distance of a grabbed item!
-TUTORIAL.PUSHING_AND_PULLING.DUMMY_TEXT	Press and hold [grab] on an object and use [push] to alter the distance of the item you grabbed!
+TUTORIAL.PUSHING_AND_PULLING.DUMMY_TEXT	Press and hold [grab] on an object and use [pushAndPull] to alter the distance of the item you grabbed!
 TUTORIAL.ROTATING.TEXT	Rotate grabbed objects using [grab2].
 TUTORIAL.ROTATING.FOCUS_TEXT	Rotate stuff to fill the progress bar!
 TUTORIAL.ROTATING.DUMMY_TEXT	While holding an object with [grab], press and hold [grab2] and move your aim to rotate it. Rotate until you fill the progress bar!
@@ -58,19 +58,19 @@ TUTORIAL.TRUCK.FOCUS_TEXT	Get into the truck and send a message!
 TUTORIAL.TRUCK.DUMMY_TEXT	Walk into the truck, grab and hold the message area on the truck screen with [grab] to send a message!
 TUTORIAL.HEALING.TEXT	Share your health with other players by grabbing their necks!
 TUTORIAL.REVIVING.TEXT	Revive other players by extracting their heads!
-TUTORIAL.CHARGING_STATION.TEXT	Buy <b><u>POWER CRYSTALS</u></b> for the <b><u>CHARGING STATION</u></b> to recharge and repair your gear!
+TUTORIAL.CHARGING_STATION.TEXT	Buy <b><u>ENERGY CRYSTALS</u></b> for the <b><u>CHARGING STATION</u></b> to recharge and repair your gear!
 TUTORIAL.ONLY_ONE_EXTRACTION.TEXT	Only one <b><u>EXTRACTION POINT</u></b> can be active at a time, find the current one using your map!
 TUTORIAL.CHAT.TEXT	Press [chat] to open the chat! It's fun!
 TUTORIAL.FINAL_EXTRACTION.TEXT	Time to leave, the truck heals you and revives carried player heads!
 TUTORIAL.MULTIPLE_EXTRACTIONS.TEXT	This level has multiple <b><u>EXTRACTION POINTS</u></b>, you must clear them all to leave!
 TUTORIAL.SHOP.TEXT	This is the <b><u>SHOP</u></b>, extract items to purchase. No harm lasts here!
 TUTORIAL.EXPRESSIONS.TEXT	Use [expression1]/[expression2]/[expression3]/[expression4]/[expression5]/[expression6] to make expressions. You can even mix!
-TUTORIAL.OVERCHARGE_1.TEXT	Grabbing an enemy will now cause overcharge, when full you get blasted.
+TUTORIAL.OVERCHARGE_1.TEXT	Grabbing a monster will now cause overcharge, when full you get blasted.
 TUTORIAL.OVERCHARGE_2.TEXT	Multiple people will dampen the overcharge effect.
 TUTORIAL.HEAD_SPECTATE_1.TEXT	While dead your head charges, use that charge to briefly possess your head.
-TUTORIAL.HEAD_SPECTATE_2.TEXT	While possessing your head, hold [jump] to jump. Hold to jump higher at a greater cost.
+TUTORIAL.HEAD_SPECTATE_2.TEXT	While possessing your head, hold [jump] to jump. Hold longer to jump higher at a greater cost.
 TUTORIAL.ENEMY_ELSA.TEXT	PET THE DOG!
-MOON_UI.SKIP	[menu] to skip
+MOON_UI.SKIP	[back] to skip
 TUTORIAL.EXTRACTION_REMINDER.TEXT	Fill <b><u>EXTRACTION POINTS</u></b> with valuables.
 TUTORIAL.COSMETIC_WORLD_OBJECT_1.TEXT	This is a <b><u>COSMETIC BOX</u></b>, extract it for a reward.
 TUTORIAL.COSMETIC_WORLD_OBJECT_2.TEXT	If it gets damaged, you can <b><u>HEAL</u></b> it using your own health.
@@ -190,3 +190,14 @@ ARENA.MESSAGE.GAME_OVER	Game Over
 SPECTATE_LIST.HEADER	The Broken Ones:
 ITEM.CART.MODE_STRONG	Mode: Strong
 ITEM.CART.MODE_WEAK	Mode: Weak
+CHAT.PREFIX	Chat:
+SPECTATE_HEAD.PROMPT	Press [interact]
+ENEMY.SNATCHER	Pony
+MAP.SIGNAL_OFFLINE	Signal Offline
+MAP.SHOP.EMPTY	Empty
+MAP.SHOP.TITLE	Shopping List
+TUTORIAL.GAMEPAD_PUSHING_AND_PULLING.TEXT	Use [pushPull] and aim [aim] to alter the distance of grabbed objects.
+TUTORIAL.GAMEPAD_PUSHING_AND_PULLING.DUMMY_TEXT	While grabbing an object with [grab], hold [pushPull] to alter distance with [aim] until you fill the progress bar!
+ITEM.GUN_REVOLVER	Human Gun
+ITEM.ORB_BATTERY	Charging Orb
+ITEM.MELEE_WHIP	Human Adventure Cable
